@@ -1,0 +1,11 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import pageHtml from '../../data/raw/page__webinars.html?raw';
+---
+<Layout
+  title={"Free Webinars on Data Science, AI, ML & More | DataMites"}
+  description={"Join free webinars hosted by industry experts at DataMites. Stay updated on Data Science, AI, ML, and career trends in the tech world."}
+  keywords={"data science webinar, free AI webinars, live sessions, datamites events"}
+>
+  <Fragment set:html={pageHtml} />
+</Layout>

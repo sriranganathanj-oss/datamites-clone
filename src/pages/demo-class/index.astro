@@ -1,0 +1,11 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import pageHtml from '../../data/raw/page__demo-class.html?raw';
+---
+<Layout
+  title={"Free Demo Class – Try DataMites Courses Before You Enroll"}
+  description={"Attend a free demo class on Data Science, AI, or Python with expert trainers. Experience the quality of DataMites training before enrolling."}
+  keywords={"free demo class, try data science class, ai demo session, python class trial, datamites free demo"}
+>
+  <Fragment set:html={pageHtml} />
+</Layout>

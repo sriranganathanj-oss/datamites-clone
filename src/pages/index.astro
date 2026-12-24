@@ -1,0 +1,11 @@
+---
+import Layout from '../layouts/Layout.astro';
+import pageHtml from '../data/raw/page__index.html?raw';
+---
+<Layout
+  title={"Datamites Global Training Institute - Data Science & AI Courses"}
+  description={"Join DataMites® – India’s #1 training institute for Data Science, Artificial Intelligence, Data Analytics, Python, and more. Get certified with expert-led courses, internships, and placement support."}
+  keywords={"Datamites Training Institute, Best Training Institute, Top Courses, Data Science Courses, Artificial intelligence Courses, Data Analytics Courses, Data Analyst Training, Machine Learning Training, Deep learning, Python Training, R, Statistics, Classroom Training, ONLINE Training"}
+>
+  <Fragment set:html={pageHtml} />
+</Layout>

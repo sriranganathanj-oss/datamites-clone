@@ -1,0 +1,1193 @@
+<style>body {font-family: "Open Sans", Helvetica, sans-serif  } .font-1,.post-content .post-summary {font-family: "Roboto", Helvetica, sans-serif}.font-text{font-family: Verdana, Helvetica, sans-serif}.h1, .h2, .h3, .h4, .h5, .h6, h1, h2, h3, h4, h5, h6 {font-family: "Roboto", Helvetica, sans-serif}.section-mid-title .title {font-family: "Roboto", Helvetica, sans-serif}.section .section-content .title {font-family: "Roboto", Helvetica, sans-serif}.section .section-head .title {font-family: "Open Sans", Helvetica, sans-serif}.sidebar-widget .widget-head .title {font-family: "Open Sans", Helvetica, sans-serif}.post-content .post-text {font-family: Verdana, Helvetica, sans-serif}  .top-bar,.news-ticker-title,.section .section-head .title,.sidebar-widget .widget-head,.section-mid-title .title, #comments .comment-section > .nav-tabs > .active > a,.reaction-num-votes, .modal-newsletter .btn {background-color: #006fbb} .section .section-head,.section-mid-title, .comment-section .nav-tabs {border-bottom: 2px solid #006fbb;} .post-content .post-summary h2 {font-family: Verdana, Helvetica, sans-serif}
+a:hover, a:focus, a:active, .navbar-inverse .navbar-nav > li > a:hover, .navbar-inverse .navbar-nav .dropdown-menu > li:hover > a, .navbar-inverse .navbar-nav .dropdown-menu > li:focus > a, .navbar-inverse .navbar-nav .dropdown-menu > li.active > a, .navbar-inverse .navbar-nav .open .dropdown-menu > li > a:focus, .navbar-inverse .navbar-nav .open .dropdown-menu > li > a:hover, .comment-lists li .btn-comment-reply, .comment-lists li .btn-comment-like, .f-random-list li .title a:hover, .link-forget, .captcha-refresh, .nav-footer li a:hover, .mobile-menu-social li a:hover, .mobile-menu-social li a:focus, .post-files .file button, .icon-newsletter, .btn-load-more:hover, .post-next-prev p span, .list-footer-categories li a:hover {color: #f78e1c;}  .navbar-toggle, .navbar-inverse .navbar-toggle, .nav-payout-accounts > li.active > a, .nav-payout-accounts > li.active > a:focus, .nav-payout-accounts > li.active > a:hover, .nav-payout-accounts .active > a, .swal-button--danger, .sidebar-widget .tag-list li a:hover, .spinner > div, .search-form button {background-color: #f78e1c !important;}  .navbar-default .navbar-nav > .active > a::after, .navbar-default .navbar-nav > li > a:hover:after, .navbar-inverse .navbar-nav .active a::after, .poll .result .progress .progress-bar {background-color: #f78e1c;}  .btn-custom {background-color: #f78e1c;border-color: #f78e1c;}  ::selection {background: #f78e1c !important;color: #fff;}  ::-moz-selection {background: #f78e1c !important;color: #fff;}  .navbar-inverse .navbar-nav > .active > a, .navbar-inverse .navbar-nav > .active > a:hover, .navbar-inverse .navbar-nav > .active > a:focus, .navbar-inverse .navbar-nav > .open > a, .navbar-inverse .navbar-nav > .open > a:hover, .navbar-inverse .navbar-nav > .open > a:focus {color: #f78e1c !important;background-color: transparent;}  .navbar-inverse .navbar-nav > li > a:focus, .navbar-inverse .navbar-nav > li > a:hover {background-color: transparent;color: #f78e1c;}  .form-input:focus {border-color: #f78e1c;outline: 0 none;}  .post-content .post-tags .tag-list li a:hover, .profile-buttons ul li a:hover {border-color: #f78e1c;background-color: #f78e1c;}  .auth-form-input:focus, .form-textarea:focus, .custom-checkbox:hover + label:before, .leave-reply .form-control:focus, .page-contact .form-control:focus, .comment-error {border-color: #f78e1c;}  .custom-checkbox:checked + label:before {background: #f78e1c;border-color: #f78e1c;}  .comments .comments-title {border-bottom: 2px solid #f78e1c;}  .comment-loader-container .loader, .sub-comment-loader-container .loader {border-top: 5px solid #f78e1c;}  .newsletter .newsletter-button {background-color: #f78e1c;border: 1px solid #f78e1c;}  .post-author-meta a:hover, .post-item-no-image .caption-video-no-image .title a:hover, .comment-meta .comment-liked, .cookies-warning a {color: #f78e1c !important;}  .video-label, .filters .btn:focus:after, .filters .btn:hover:after, .filters .btn:active:after, .filters .active::after {background: #f78e1c;}  .pagination .active a {border: 1px solid #f78e1c !important;background-color: #f78e1c !important;color: #fff !important;}  .pagination li a:hover, .pagination li a:focus, .pagination li a:active, .custom-checkbox input:checked + .checkbox-icon {background-color: #f78e1c;border: 1px solid #f78e1c;}  .search-form, .dropdown-more {border-top: 3px solid #f78e1c;}.mobile-language-options li .selected, .mobile-language-options li a:hover {color: #f78e1c;border: 1px solid #f78e1c;}@media screen and (max-width: 480px) {.reaction-num-votes {right: 0 !important;}}.post-text iframe{max-width: 100% !important}
+	/* altered code #04/03/2023 added active class css */
+    .navbar-default .navbar-nav > .active > a{
+    color: #ffffff !important;
+    background-color: #f78e1c !important;
+	}
+	.navbar-default .navbar-nav > li > a {
+    background-color: #006fbb;
+    color: #ffffff !important;
+    }
+    .navbar-default .navbar-nav > li > a:hover {
+    background-color: #006fbb;
+	}
+	.navbar-default .navbar-nav > .active > a:hover {
+    color: #ffffff !important;
+    background-color: #f78e1c !important;
+	}
+	.main-menu {
+    border-top: none;
+    box-shadow: none;
+	}
+	@media (min-width: 768px){
+		.navbar-nav>li:not(:first-child) {
+		/*border-left:1px solid #000;*/
+		}
+	}
+</style>
+<style>
+        .navbar-nav {
+            background-color: #ffffff;
+            border-bottom: 5px solid #bf2f5a;
+            width: 100%;
+        }
+
+        .navbar-default .navbar-nav>li>a:hover:after,
+        .navbar-default .navbar-nav .active a::after {
+            background-color: #bf2f5a !important;
+        }
+
+        .navbar-default .navbar-nav>li>a {
+            color: rgb(233, 233, 233) !important;
+        }
+
+        .navbar-default .navbar-nav>li>a:hover {
+            color: #fff !important;
+        }
+
+        .navbar-nav>li>a {
+            position: relative;
+            border-left: 1px solid #383838;
+        }
+
+        .nav-list>a:hover .navbar-nav>li {
+            background-color: #bf2f5a !important;
+        }
+
+        .navbar-nav>li:first-child>a {
+            border-left: 0px;
+        }
+    </style>
+<style>
+        #footer {
+            background: #333;
+        }
+
+        .footer-heading {
+            color: #dddddd;
+            padding: 10px 0;
+        }
+
+        .line-thick {
+            border: 2px solid #666;
+        }
+
+        .list-border-top {
+            border-top: 1px solid #444;
+        }
+
+        .list-border-bottom {
+            border-bottom: 1px solid #232323;
+            padding: 6px 0;
+        }
+
+        .ul-border-bottom {
+            border-bottom: 1px solid #444;
+            width: 70%;
+        }
+
+        .bordered {
+            border-bottom: 1px solid #444;
+        }
+
+        .text-grey>a {
+            color: #cccccc;
+        }
+
+        .text-grey>a:hover {
+            color: white;
+        }
+
+        .no-style {
+            list-style: none;
+            padding: 0;
+        }
+
+        .m-2 {
+            margin: 2px;
+        }
+
+        .boxed-border {
+            box-sizing: border-box;
+        }
+
+        .w-70 {
+            width: 90%;
+        }
+
+        .f-random-list>li {
+            margin-bottom: 0;
+            /* border-bottom: 1px solid #444; */
+        }
+
+        .f-random-list {
+            /*border-bottom: 1px solid #444;*/
+        }
+
+        .list-right>.title>a {
+            color: #cccccc !important;
+        }
+
+        .list-right>.title>a:hover {
+            color: white !important;
+        }
+
+        .date-view {
+            color: #aaa;
+            font-size: 85%;
+        }
+        .footer-bottom p {
+    		color: #aaa;
+		}
+    </style>
+
+<!-- Google Tag Manager (noscript) -->
+
+<!-- End Google Tag Manager (noscript) -->
+    <div class="wrapper">
+
+<div id="overlay_bg" class="overlay-bg"></div>
+<div class="mobile-nav-search">
+    <div class="search-form">
+        <form action="https://datamites.com/blog/search/" method="get">
+            <input type="text" name="q" maxlength="300" pattern=".*\S+.*" class="form-control form-input" placeholder="Search..." required>
+            <button class="btn btn-default"><i class="icon-search"></i></button>
+        </form>
+    </div>
+</div>
+<div id="navMobile" class="nav-mobile">
+<div class="nav-mobile-inner">
+<div class="row">
+<div class="col-sm-12 mobile-nav-buttons">
+</div>
+</div>
+<div class="row">
+<div class="col-sm-12">
+<ul class="nav navbar-nav">
+<li class="nav-item"><a href="/blog" class="nav-link">Home</a></li>
+<li class="nav-item dropdown">
+<a href="#" class="dropdown-toggle nav-link" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="true">Data Science<i class="icon-arrow-down"></i></a>
+<ul class="dropdown-menu">
+<li class="nav-item"><a href="/blog/data-science-resources/"  class="nav-link">Data Science Resources</a> </li>
+<li class="nav-item"><a href="/blog/data-engineer-resources/"  class="nav-link">Data Engineer Resources</a> </li>
+<li class="nav-item"><a href="/blog/data-analytics-resources/"  class="nav-link">Data Analytics Resources</a> </li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a href="#" class="dropdown-toggle nav-link" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="true">AI &amp; ML<i class="icon-arrow-down"></i></a>
+<ul class="dropdown-menu">
+<li class="nav-item"><a href="/blog/deep-learning-resources/"  class="nav-link">Deep Learning Resources</a> </li>
+<li class="nav-item"><a href="/blog/artificial-intelligence/"  class="nav-link">AI Resources</a> </li>
+<li class="nav-item"><a href="/blog/machine-learning-resources/"  class="nav-link">ML Resources</a> </li>
+<li class="nav-item"><a href="/blog/mlops-resources/"  class="nav-link">MLOPs Resources</a> </li>
+<li class="nav-item"><a href="/blog/ai-product-resources//"  class="nav-link">AI Product Resources</a> </li>
+<li class="nav-item"><a href="/blog/ai-finance-resources//"  class="nav-link">AI Finance Resources</a> </li>
+<li class="nav-item"><a href="/blog/ai-marketing-resources//"  class="nav-link">AI Marketing Resources</a> </li>
+<li class="nav-item"><a href="/blog/ai-hr-resources//"  class="nav-link">AI HR Resources</a> </li>
+<li class="nav-item"><a href="/blog/ai-healthcare-resources//"  class="nav-link">AI Healthcare Resources</a> </li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a href="#" class="dropdown-toggle nav-link" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="true">Programming<i class="icon-arrow-down"></i></a>
+<ul class="dropdown-menu">
+<li class="nav-item"><a href="/blog/python-resources/"  class="nav-link">Python Resources</a> </li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a href="#" class="dropdown-toggle nav-link" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="true">Tools<i class="icon-arrow-down"></i></a>
+<ul class="dropdown-menu">
+<li class="nav-item"><a href="/blog/tableau-resources/"  class="nav-link">Tableau Resources</a> </li>
+<li class="nav-item"><a href="/blog/power-bi-resources/"  class="nav-link">Power BI Resources</a> </li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a href="#" class="dropdown-toggle nav-link" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="true">IT Resources<i class="icon-arrow-down"></i></a>
+<ul class="dropdown-menu">
+<li class="nav-item"><a href="/blog/it-courses/"  class="nav-link">IT Courses</a> </li>
+<li class="nav-item"><a href="/blog/it-companies/"  class="nav-link">IT Companies</a> </li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a href="#" class="dropdown-toggle nav-link" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="true">Success Stories<i class="icon-arrow-down"></i></a>
+<ul class="dropdown-menu">
+<li class="nav-item"><a href="/blog/ai-career-success-stories//"  class="nav-link">AI Career Success Stories</a> </li>
+<li class="nav-item"><a href="/blog/data-science-success-stories/"  class="nav-link">Data Science Success Stories</a> </li>
+<li class="nav-item"><a href="/blog/data-analytics-success-stories//"  class="nav-link">Data Analytics Success Stories</a> </li>
+<li class="nav-item"><a href="/blog/python-career-success-stories//"  class="nav-link">Python Career Success Stories</a> </li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a href="#" class="dropdown-toggle nav-link" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="true">Others<i class="icon-arrow-down"></i></a>
+<ul class="dropdown-menu">
+<li class="nav-item"><a href="/blog/resources/"  class="nav-link">Resources</a> </li>
+<li class="nav-item"><a href="/blog/press-release/"  class="nav-link">Press Releases</a> </li>
+<li class="nav-item"><a href="/blog/other-resources/"  class="nav-link">Other Resources</a> </li>
+<li class="nav-item"><a href="/blog/iot-resources/"  class="nav-link">IoT Resources</a> </li>
+<li class="nav-item"><a href="/blog/career-guidance/"  class="nav-link">Career Guidence</a> </li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a href="#" class="dropdown-toggle nav-link" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="true">Popular Courses<i class="icon-arrow-down"></i></a>
+<ul class="dropdown-menu">
+<li class="nav-item"><a href="/data-analytics-certification-course-training/"  target="_blank"  class="nav-link">Data Analyst Courses</a> </li>
+<li class="nav-item"><a href="/artificial-intelligence-training/"  target="_blank"  class="nav-link">AI Courses</a> </li>
+<li class="nav-item"><a href="/data-science-training/"  target="_blank"  class="nav-link">Data Science Courses</a> </li>
+<li class="nav-item"><a href="/"  target="_blank"  class="nav-link">Visit Datamites</a> </li>
+</ul>
+</li>
+<li class="nav-item">
+<form action="https://datamites.com/blog/switch-dark-mode/" method="post">
+<input type="hidden" name="app_csrf_token" value="aecbf3dec2dae19e79c46811f6638336" /><input type="hidden" name="back_url" value="https://datamites.com/blog/data-science-job-interviews/">
+<button type="submit" name="theme_mode" value="dark" class="btn-switch-mode-mobile">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="dark-mode-icon" viewBox="0 0 16 16">
+<path d="M6 .278a.768.768 0 0 1 .08.858 7.208 7.208 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277.527 0 1.04-.055 1.533-.16a.787.787 0 0 1 .81.316.733.733 0 0 1-.031.893A8.349 8.349 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.752.752 0 0 1 6 .278z"/>
+</svg>
+</button>
+</form>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="nav-mobile-footer">
+<ul class="mobile-menu-social">
+    <li><a class="facebook" href="https://www.facebook.com/DataMites/" target="_blank"><i class="icon-facebook"></i></a></li>
+    <li><a class="twitter" href="https://twitter.com/DataMites" target="_blank"><i class="icon-twitter"></i></a></li>
+    <li><a class="instagram" href="https://www.instagram.com/datamites/" target="_blank"><i class="icon-instagram"></i></a></li>
+    <li><a class="linkedin" href="https://in.linkedin.com/company/datamites" target="_blank"><i class="icon-linkedin"></i></a></li>
+    <li><a class="youtube" href="https://www.youtube.com/channel/UCpbMQO3wyA-vfYiCiIGB8Iw" target="_blank"><i class="icon-youtube"></i></a></li>
+</ul>
+</div>
+</div>
+<div id="modal_newsletter" class="modal fade modal-center modal-newsletter" role="dialog">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-body">
+                <button type="button" class="close" data-dismiss="modal"><i class="icon-close" aria-hidden="true"></i></button>
+                <h4 class="modal-title">Join Our Newsletter</h4>
+                <p class="modal-desc">Join our subscribers list to get the latest news, updates and special offers directly in your inbox</p>
+                <form id="form_newsletter_modal" class="form-newsletter" data-form-type="modal">
+                    <div class="form-group">
+                        <div class="modal-newsletter-inputs">
+                            <input type="email" name="email" class="form-control form-input newsletter-input" placeholder="Email">
+                            <button type="submit" id="btn_modal_newsletter" class="btn">Subscribe</button>
+                        </div>
+                    </div>
+                    <input type="text" name="url">
+                    <div id="modal_newsletter_response" class="text-center modal-newsletter-response">
+                        <div class="form-group text-center m-b-0 text-close">
+                            <button type="button" class="text-close" data-dismiss="modal">No, thanks</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<style>
+.left_side_bar_main_div a.active{color:var(--vr-theme-color)!important}.left_side_bar_main_div a.normal{color:#000!important;font-weight:500}.left_side_bar_main_div{background-color:#f6f6f6;padding:10px;height:fit-content}.left_side_bar::-webkit-scrollbar{width:2px;background-color:#d9d6d6}.left_side_bar{height:480px;overflow-y:auto}.left_side_bar ul{padding-left:1rem!important;margin-top:20px}.left_side_bar>ul>li{padding-top:10px!important;font-weight:500;padding:0 10px 6px 0}.left_side_bar li.h2-parent{margin-bottom:5px;position:relative}.left_side_bar li.h2-parent>a{font-weight:600;font-size:14px;display:flex;justify-content:space-between;align-items:center;padding:5px 0;cursor:pointer}.left_side_bar li.h2-parent .toggle-icon{font-size:10px;transition:transform 0.3s ease;display:inline-block;margin-left:8px;padding:5px;cursor:pointer;border-radius:3px}.left_side_bar li.h2-parent .toggle-icon:hover{background-color:rgba(0,0,0,0.1)}.left_side_bar li.h2-parent.expanded .toggle-icon{transform:rotate(180deg)}.left_side_bar ul.h3-list{max-height:0;overflow:hidden;transition:max-height 0.3s ease;padding-left:15px!important;margin-top:0;margin-bottom:0}.left_side_bar li.h2-parent.expanded ul.h3-list{max-height:500px}.left_side_bar li.h3-child{padding:3px 0!important;margin:0}.left_side_bar li.h3-child a{font-weight:400;font-size:13px;padding-left:10px;display:block;color:#555!important}@media (min-width:992px){.left_side_bar_main_div{position:sticky;top:0;height:700px!important}.left_side_bar li{list-style-type:none}.left_side_bar li.h3-child{list-style-type:none}}@media (max-width:992px){.left_side_bar_main_div{margin-bottom:20px}}@media (max-width:767px){.left_side_bar{height:auto}.left_side_bar>ul>li{list-style-type:decimal;padding:0;margin-left:10px}.left_side_bar li.h3-child{list-style-type:lower-alpha;margin-left:20px}}
+
+@media screen and (max-width:991px) {
+    .d-none{
+        display:none;
+    }
+}
+</style>
+<div id="wrapper">
+    <div class="container">
+        <div class="row">
+            <div class="col-sm-12 page-breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item">
+                        <a href="/blog">Home</a>
+                    </li>
+                                                <li class="breadcrumb-item active"><a href="/blog/data-science-resources">Data Science Resources</a></li>
+                                            <li class="breadcrumb-item active"> Data Science Job Interviews</li>
+                </ol>
+            </div>
+                                    <div class="col-md-3 col-sm-2 col-lg-3 col-12 left_side_bar_main_div d-none ">
+                <div class="left_side_bar" id="sidebar"> 
+                <h3 class="text-black h3"style="font-size:24px;font-weight: 900; padding: 0px 10px 0px 14px; margin-top:20px;">Content</h3>
+                    <ul>       
+                        <li class="h2-parent has-children"><a href="#" data-type="h2" data-index="0">What kind of questions to expect?<span class="toggle-icon">▼</span></a><ul class="h3-list"><li class="h3-child"><a href="#" data-type="h3" data-parent="0" data-index="0">General Questions</a></li><li class="h3-child"><a href="#" data-type="h3" data-parent="0" data-index="1">Statistics Questions:</a></li><li class="h3-child"><a href="#" data-type="h3" data-parent="0" data-index="2">Programming Questions:</a></li><li class="h3-child"><a href="#" data-type="h3" data-parent="0" data-index="3">Modeling &amp; Problem Solving:</a></li><li class="h3-child"><a href="#" data-type="h3" data-parent="0" data-index="4">Behavioural and Cultural fit</a></li></ul></li>                    </ul>
+                </div>
+      
+            </div>
+                                    <div id="content" class="col-sm-7 col-xs-12">
+                <div class="post-content">
+                    <p class="m-0">
+                        <a href="/blog/data-science-resources/">
+                            <label class="category-label" style="background-color: #000000">
+                                Data Science Resources                            </label>
+                        </a>
+                                            </p>
+                    <h1 class="title">Data Science Job Interviews</h1>
+                                           
+                        <h2 class="post-summary">
+                                Prepare for Data Science job interviews with insights into common interview questions, technical skills, problem-solving approaches, and key concepts. Learn how to confidently handle interviews and improve your chances of landing the right role.                            </h2>
+                     
+                                        <div class="post-meta">
+                                                    <span class="post-author-meta sp-left">
+                                <a href="/blog/profile/datamites-team/" class="m-r-0">
+                                    <img src="https://datamites.com/blog/uploads/profile/202408/avatar_2_66c8853542b85.jpg" alt="Datamites Team" width="30px" height="30px">
+                                    Datamites Team                                </a>
+                            </span>
+                                                <div class="post-details-meta-date">
+                                                            <span class="sp-left">Aug 27, 2026</span>
+                                                                    <span class="sp-left sp-post-update-date">Updated:&nbsp;Aug 27, 2026</span>
+                                                        </div>
+                        <div class="post-comment-pageviews">
+                                                            <span class="comment"><i class="icon-comment"></i>0</span>
+                                                            <span><i class="icon-eye"></i>4520</span>
+                                                    </div>
+                    </div>
+                    <div class="post-share">
+                        <ul class="share-box">
+        <li class="share-li">
+        <a href="javascript:void(0)" onclick="window.open('https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdatamites.com%2Fblog%2Fdata-science-job-interviews%2F', 'Share This Post', 'width=640,height=450');return false" class="social-btn-sm facebook" rel="noopener noreferrer nofollow">
+            <i class="icon-facebook"></i>
+        </a>
+    </li>
+    <li class="share-li">
+        <a href="javascript:void(0)" onclick="window.open('https://twitter.com/share?url=https%3A%2F%2Fdatamites.com%2Fblog%2Fdata-science-job-interviews%2F&amp;text=Data+Science+Job+Interviews', 'Share This Post', 'width=640,height=450');return false" class="social-btn-sm twitter" rel="noopener noreferrer nofollow">
+            <i class="icon-twitter"></i>
+        </a>
+    </li>
+    <li>
+        <a href="javascript:void(0)" onclick="window.open('http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fdatamites.com%2Fblog%2Fdata-science-job-interviews%2F', 'Share This Post', 'width=640,height=450');return false" class="social-btn-sm linkedin" rel="noopener noreferrer nofollow">
+            <i class="icon-linkedin"></i>
+        </a>
+    </li>
+    <li class="li-whatsapp">
+        <a href="https://api.whatsapp.com/send?text=Data+Science+Job+Interviews - https%3A%2F%2Fdatamites.com%2Fblog%2Fdata-science-job-interviews%2F" class="social-btn-sm whatsapp" target="_blank" rel="noopener noreferrer nofollow">
+            <i class="icon-whatsapp"></i>
+        </a>
+    </li>
+    <li>
+        <a href="javascript:void(0)" onclick="window.open('http://pinterest.com/pin/create/button/?url=https%3A%2F%2Fdatamites.com%2Fblog%2Fdata-science-job-interviews%2F&amp;media=https://datamites.com/blog/uploads/images/202608/image_600x300_6a9036d5ec007.jpg', 'Share This Post', 'width=640,height=450');return false" class="social-btn-sm pinterest" rel="noopener noreferrer nofollow">
+            <i class="icon-pinterest"></i>
+        </a>
+    </li>
+        </ul>                    </div>
+                    <div class="post-image">
+    <div class="post-image-inner" style="width:100%;height:100%">
+                        <img src="https://datamites.com/blog/uploads/images/202608/image_600x300_6a9036d5ec007.jpg" class="img-responsive center-image" alt="Data Science Job Interviews" width="750px" height="400px"/>
+                                    <figcaption class="img-description">Data Science Job Interviews</figcaption>
+                                </div>
+</div>
+
+                                        <div class="col-xs-12 col-sm-6 col-md-2 left_side_bar_main_div visible-xs-block">
+                        <div class="left_side_bar">
+                            <h3 class="h3" style="font-size:20px; font-weight: 600; padding: 0px 10px 0px 14px; margin-top: 5px;">
+                                <a data-toggle="collapse" href="#sidebarContent" aria-expanded="false" aria-controls="sidebarContent" style="cursor: pointer;color: rgb(72 68 68) !important;">
+                                    Content <span class="glyphicon glyphicon-chevron-down"></span>
+                                </a>
+                            </h3>
+                            <div id="sidebarContent" class="collapse">
+                                <ul>
+                                    <li class="h2-parent has-children"><a href="#" data-type="h2" data-index="0">What kind of questions to expect?<span class="toggle-icon">▼</span></a><ul class="h3-list"><li class="h3-child"><a href="#" data-type="h3" data-parent="0" data-index="0">General Questions</a></li><li class="h3-child"><a href="#" data-type="h3" data-parent="0" data-index="1">Statistics Questions:</a></li><li class="h3-child"><a href="#" data-type="h3" data-parent="0" data-index="2">Programming Questions:</a></li><li class="h3-child"><a href="#" data-type="h3" data-parent="0" data-index="3">Modeling &amp; Problem Solving:</a></li><li class="h3-child"><a href="#" data-type="h3" data-parent="0" data-index="4">Behavioural and Cultural fit</a></li></ul></li>                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                                        <div class="post-text">
+                        <p style="text-align: justify;">After all the hard work you put in to get <a href="/blog/data-scientist-where-to-start/" target="_blank" rel="noopener">prepared for a Data Science career</a>, the next important step is preparing for a Data Science job interview. Even if you are confident in your skills and have a strong professional background, a Data Science interview can still be a stressful experience.</p>
+
+<p style="text-align: justify;">Data Science interviews are often practical and hands-on, so preparing well requires time and consistent practice rather than simply memorizing questions found online. Depending on the role, you may encounter technical screening questions such as:</p>
+
+<ol style="text-align: justify;">
+
+<li>What is a random forest?</li>
+
+<li>How to interpret a p-value</li>
+
+<li>Where do you use the decision tree algorithm?</li>
+
+<li>Which language you prefer R or Python and why so?</li>
+
+</ol>
+
+<p style="text-align: justify;">You may also encounter open-ended questions during the screening or interview process, such as:</p>
+
+<ul style="text-align: justify;">
+
+<li>How can Data Science help a business?</li>
+
+<li>Why did you choose to become a Data Scientist?</li>
+
+</ul>
+
+<p style="text-align: justify;">Although these questions may seem simple, they can lead to lengthy answers. A good approach is to prepare your responses beforehand and keep them clear, concise, and focused, ideally answering straightforward questions within about a minute.</p>
+
+<p style="text-align: justify;">This preparation will help you communicate your knowledge confidently while leaving enough room for the interviewer to explore your experience and problem-solving approach.</p>
+
+<h1 style="text-align: justify;"><strong>What do interviewers looking for?</strong></h1>
+
+<p style="text-align: justify;">From my experience of working with big companies in advising them in Data Science Strategy, I can tell you that many companies, even the big ones, have a limited idea about what a data scientist should know. &nbsp;Some require Data Scientists with strong business &amp; analysis skills and expect them to drive Data Science projects with a team of Machine learning experts, Analysts and Developers, while others expect Data Scientists to a strong knowledge in creating models and building things by themselves. Especially, if the <a href="/blog/data-science-team-structure-where-do-i-fit/" target="_blank" rel="noopener">Data Science team</a> is just a few people and Data Scientist should be capable of building things.</p>
+
+<h2 style="text-align: justify;"><strong>What kind of questions to expect?</strong></h2>
+
+<p style="text-align: justify;">Well, this depends on the kind of job role you have applied for. That being said, the questions in Data Science interviews can be broadly categorized into 5 areas: 1.General 2. Statistics 3. Programing including R, Python etc., 4. Modelling &amp; Problem Solving 5. Behavioural and Cultural fit</p>
+
+<p style="text-align: justify;">And of course, some terrible questions, which generally have no answers, to test your temperament.</p>
+
+<h3 style="text-align: justify;"><strong>General Questions</strong></h3>
+
+<p style="text-align: justify;">These are usually to know the high-level knowledge in Data Science.</p>
+
+<ol style="text-align: justify;">
+
+<li>How Data Science is different from traditional business intelligence?</li>
+
+<li>Do you think Data Science can be useful to our organization? How?</li>
+
+<li>What are the different types of Analytics? (for ex., Descriptive, Predictive, Discovery, and Prescriptive..)</li>
+
+<li>What would be the timeline you suggest to transform our organization to Data Science enabled organization &nbsp;(Typically this question for senior professionals as Data Scientist)</li>
+
+<li>What steps would you follow to solve a Data Science problem?</li>
+
+<li>How would you explain a Data Science project to a non-technical stakeholder?</li>
+
+<li>How would you determine whether a business problem can be solved using Data Science?</li>
+
+</ol>
+
+<h3 style="text-align: justify;"><strong>Statistics Questions:</strong></h3>
+
+<p style="text-align: justify;">These questions are intended to test your knowledge in applied statistics and math.</p>
+
+<ol style="text-align: justify;">
+
+<li>What is regression, where it is applied?</li>
+
+<li>Explain Binomial Probability Formula?</li>
+
+<li>What does the R-Square value mean?</li>
+
+<li>Explain the Central limit theorem with an example.5. What is Gaussian distribution? Where it is applied?</li>
+
+<li>What is Gaussian distribution? Where it is applied?</li>
+
+<li>What is a p-value, and how do you interpret it?</li>
+
+<li>What is the difference between correlation and causation?</li>
+
+<li>What are Type I and Type II errors?</li>
+
+<li>What is statistical significance?</li>
+
+<li>What is statistical power?</li>
+
+<li>How would you handle outliers?</li>
+
+<li>How would you determine whether a result is statistically significant?</li>
+
+</ol>
+
+<h3 style="text-align: justify;"><strong>Programming Questions:</strong></h3>
+
+<p style="text-align: justify;">These questions would be focussed on general programming skills, SQL and data retrieving skills, big data, popular applications for data analysis and languages such as R and Python.</p>
+
+<ol style="text-align: justify;">
+
+<li>What is sparsity? How do you deal with it?</li>
+
+<li>Model Performance vs Accuracy, which is more important when designing a machine learning model?</li>
+
+<li>How would you represent 5-dimensional data effectively?</li>
+
+<li>What is the difference between an outer join, inner join, left/right join, and union?</li>
+
+<li>What Python libraries do you commonly use for Data Science and why?</li>
+
+<li>How would you handle missing values using Pandas?</li>
+
+<li>How would you identify and remove duplicate records?</li>
+
+<li>What is the difference between NumPy and Pandas?</li>
+
+<li>What are CTEs in SQL?</li>
+
+<li>What are SQL window functions?</li>
+
+<li>How would you calculate a rolling average using SQL?</li>
+
+<li>How would you find the second-highest salary using SQL?</li>
+
+<li>How would you work with a dataset that is too large to fit into memory?</li>
+
+</ol>
+
+<h3 style="text-align: justify;"><strong>Modeling &amp; Problem Solving:</strong></h3>
+
+<ol style="text-align: justify;">
+
+<li>How do you identify spam emails from ham emails? Which algorithm do you suggest?</li>
+
+<li>What you prefer, 5 days of effort for developing a 90% accurate solution, or 10 days for 100% accuracy? Explain why?</li>
+
+<li>Where does a general linear model fail? Give few examples.</li>
+
+<li>How would you validate a model you created to generate a predictive model of a quantitative outcome variable using multiple regression?</li>
+
+<li>How would you detect bogus reviews, bogus Facebook accounts used for malicious purposes?</li>
+
+<li>Can you suggest a model identify plagiarism?</li>
+
+<li>How would you build a spam email classification system? Which algorithm would you choose, and how would you evaluate its performance?</li>
+
+<li>Would you choose a 90% accurate solution delivered in 5 days or a 100% accurate solution delivered in 10 days? How would you make the decision?</li>
+
+<li>What are the limitations of linear models? When would you choose a tree-based model instead?</li>
+
+<li>How would you validate a multiple linear regression model? Which metrics and diagnostic techniques would you use?</li>
+
+<li>How would you build a system to detect fraudulent or abusive accounts and reviews?</li>
+
+<li>How would you build a system to detect plagiarism or semantic similarity between documents?</li>
+
+</ol>
+
+<h3 style="text-align: justify;"><strong>Behavioural and Cultural fit</strong></h3>
+
+<ol style="text-align: justify;">
+
+<li>What do you think makes a good data scientist?</li>
+
+<li>How did you become interested in data science?</li>
+
+<li>Tell me about a time you failed, and what you have learned from it.</li>
+
+<li>What unique skills do you think you&rsquo;d bring to the team?</li>
+
+<li>Tell me about a Data Science project you took from problem definition to deployment.</li>
+
+<li>Tell me about a time your model failed in production.</li>
+
+<li>Tell me about a time you disagreed with a stakeholder.</li>
+
+<li>How do you explain technical uncertainty to a non-technical stakeholder?</li>
+
+<li>How do you verify AI-generated code or analysis before using it?</li>
+
+<li>How do you keep your Data Science and AI knowledge current?</li>
+
+</ol>
+
+<p style="text-align: justify;">Finally, it&rsquo;s all depends on how confident you are and that doesn&rsquo;t mean that you know the answer to all the possible questions. You don&rsquo;t have to master everything you need to perform that role in the interview itself, rather you will be learning and improving your skills based on the role you perform. So trust yourself, prove that you have a good foundation and can learn quickly to contribute to the role you are being interviewed for. Remember that a failed interview is a great learning opportunity so that you can crack the next one. Wish you the very best.</p>
+
+<p style="text-align: justify;"><a href="/" target="_blank" rel="noopener">Datamites&trade;</a> is a leading training institute for <a href="/data-science-training/" target="_blank" rel="noopener">Data Science courses in India</a>. Signup now and gets certified.</p>
+
+<p style="text-align: justify;">DataMites Institute offers comprehensive <a href="https://www.google.com/maps/place/DataMites+-+Data+Science+%26+Analyst+Courses+in+Ahmedabad/data=!4m2!3m1!1s0x0:0x649370fd4a331100?sa=X&amp;ved=1t:2428&amp;ictx=111" target="_blank" rel="noopener nofollow"><strong>DataMites data science training programs</strong></a> focused on helping learners develop industry-relevant skills in data science and AI. With branches in Bangalore, Pune, Hyderabad, Chennai, Mumbai, Coimbatore, and Ahmedabad, DataMites provides accessible learning opportunities for aspiring data science professionals. The programs also offer placement assistance and internship opportunities, enabling learners to gain hands-on experience and prepare for career opportunities in the industry.</p>
+
+<p id="ved-link-1" style="text-align: justify;"><img src="https://datamites.com/blog/uploads/images/202404/image_750x_661dfba058f0f.jpg" alt="Data Science Course" /></p>                    </div>
+                                        <div class="post-tags">
+                                            </div>
+                </div>
+                <div class="col-sm-12 post-next-prev">
+                    <div class="row">
+                        <div class="col-sm-6 col-xs-12 left">
+                                                            <p>
+                                    <a href="/blog/data-scientist-where-to-start/"><span><i class="icon-angle-left" aria-hidden="true"></i>Previous Article</span></a>
+                                </p>
+                                <h3 class="title">
+                                    <a href="/blog/data-scientist-where-to-start/">Data Scientist – Where to Start?</a>
+                                </h3>
+                                                    </div>
+                        <div class="col-sm-6 col-xs-12 right">
+                                                            <p>
+                                    <a href="/blog/how-ai-certification-boosts-career-opportunities-in-chennai/"><span>Next Article<i class="icon-angle-right" aria-hidden="true"></i></span></a>
+                                </p>
+                                <h3 class="title">
+                                    <a href="/blog/how-ai-certification-boosts-career-opportunities-in-chennai/">How AI Certification Boosts Career Opportunities in Chennai</a>
+                                </h3>
+                                                    </div>
+                    </div>
+                </div>
+                
+
+    <div class="col-sm-12 col-xs-12">
+        <div class="row">
+            <div class="about-author">
+                <div class="about-author-left">
+                    <a href="/blog/profile/datamites-team/" class="author-link">
+                        <img src="https://datamites.com/blog/uploads/profile/202408/avatar_2_66c8853542b85.jpg" alt="" class="img-responsive img-author">
+                    </a>
+                </div>
+                <div class="about-author-right">
+                    <div class="about-author-row">
+                        <p><strong><a href="/blog/profile/datamites-team/" class="author-link"><span class="author-desc"> Datamites Team </span></a></strong></p>
+                    </div>
+                    <div class="about-author-row" style="text-align: justify;">
+                        <p>The DataMites Team publishes insightful articles on Artificial Intelligence, Data Science, Data Analytics, Machine Learning, and emerging technologies, helping learners stay updated on industry trends, in-demand skills, career opportunities, and salary insights.</p>
+
+<p><span><strong> <a href="/" target="_blank" rel="noopener">Datamites Institute</a></strong></span> provides industry-oriented courses on Data Science, Artificial Intelligence and Machine Learning.</p>
+
+<p>DataMites is a leading global training institute with 12+ years of industry experience, 200,000+ learners trained worldwide, and 50+ offline training centres across India. Its flagship programs include Certified AI Engineer, Certified Agentic AI Professional, Certified AI Architect, Certified Data Scientist, Certified Data Analyst, and Certified Data Engineer.<br /><br />With IABAC&reg; and NASSCOM FutureSkills certifications and recognition from BusinessWorld Education with the Best Skill Development EdTech Award, DataMites delivers industry-oriented training, hands-on projects, internship opportunities, and placement assistance to prepare learners for evolving career opportunities.</p>                        <div class="profile-buttons">
+                            <ul>
+                                                                    <li><a class="facebook" href="https://www.facebook.com/DataMites/" target="_blank" rel="noopener noreferrer nofollow"><i class="icon-facebook"></i></a></li>
+                                                                    <li><a class="twitter" href="https://x.com/DataMites" target="_blank" rel="noopener noreferrer nofollow"><i class="icon-twitter"></i></a></li>
+                                                                    <li><a class="instagram" href="https://www.instagram.com/datamites/" target="_blank" rel="noopener noreferrer nofollow"><i class="icon-instagram"></i></a></li>
+                                                                    <li><a class="linkedin" href="https://in.linkedin.com/company/datamites" target="_blank" rel="noopener noreferrer nofollow"><i class="icon-linkedin"></i></a></li>
+                                                                    <li><a class="youtube" href="https://www.youtube.com/channel/UCpbMQO3wyA-vfYiCiIGB8Iw" target="_blank" rel="noopener noreferrer nofollow"><i class="icon-youtube"></i></a></li>
+                                                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+                <section class="section section-related-posts">
+                    <div class="section-head">
+                        <h4 class="title">Related Posts</h4>
+                    </div>
+                    <div class="section-content">
+                        <div class="row">
+                                                            <div class="col-sm-4 col-xs-12">
+                                    <div class="post-item-mid">
+            <div class="post-item-image">
+            <a href="/blog/how-to-build-data-pipelines-step-by-step-guide/">
+                
+
+        
+        <img src="https://datamites.com/blog/assets/img/img_bg_md.png" data-src="https://datamites.com/blog/uploads/images/202508/image_600x300_689c720a7f07b.jpg" alt="How to Build Data Pipelines: Step-by-Step Guide" class="lazyload img-responsive img-post" width="1" height="1"/>
+    
+            </a>
+        </div>
+        <h3 class="title"><a href="/blog/how-to-build-data-pipelines-step-by-step-guide/">How to Build Data Pipelines: Step-by-Step Guide</a></h3>
+    <p class="post-meta">
+            <a href="/blog/profile/prerana-b-a/">Prerana B A</a>
+    <span>Aug 13, 2025</span>
+    <span><i class="icon-comment"></i>0</span>
+    <span class="m-r-0"><i class="icon-eye"></i>1499</span>
+    </p>
+</div>                                </div>
+                                                                <div class="col-sm-4 col-xs-12">
+                                    <div class="post-item-mid">
+            <div class="post-item-image">
+            <a href="/blog/rising-demand-for-data-science-careers-in-aurangabad/">
+                
+
+        
+        <img src="https://datamites.com/blog/assets/img/img_bg_md.png" data-src="https://datamites.com/blog/uploads/images/202502/image_600x300_67bf0edd5ec76.jpg" alt="Rising Demand for Data Science Careers in Aurangabad" class="lazyload img-responsive img-post" width="1" height="1"/>
+    
+            </a>
+        </div>
+        <h3 class="title"><a href="/blog/rising-demand-for-data-science-careers-in-aurangabad/">Rising Demand for Data Science Careers in Aurangabad</a></h3>
+    <p class="post-meta">
+            <a href="/blog/profile/prerana-b-a/">Prerana B A</a>
+    <span>Feb 26, 2025</span>
+    <span><i class="icon-comment"></i>0</span>
+    <span class="m-r-0"><i class="icon-eye"></i>459</span>
+    </p>
+</div>                                </div>
+                                                                <div class="col-sm-4 col-xs-12">
+                                    <div class="post-item-mid">
+            <div class="post-item-image">
+            <a href="/blog/data-science-course-fees-in-thrissur/">
+                
+
+        
+        <img src="https://datamites.com/blog/assets/img/img_bg_md.png" data-src="https://datamites.com/blog/uploads/images/202412/image_600x300_6756e15e618b8.jpg" alt="Data Science Course Fees in Thrissur" class="lazyload img-responsive img-post" width="1" height="1"/>
+    
+            </a>
+        </div>
+        <h3 class="title"><a href="/blog/data-science-course-fees-in-thrissur/">Data Science Course Fees in Thrissur</a></h3>
+    <p class="post-meta">
+            <a href="/blog/profile/datamites-team/">Datamites Team</a>
+    <span>Dec 9, 2024</span>
+    <span><i class="icon-comment"></i>0</span>
+    <span class="m-r-0"><i class="icon-eye"></i>475</span>
+    </p>
+</div>                                </div>
+                                                                    <div class="col-sm-12"></div>
+                                                                <div class="col-sm-4 col-xs-12">
+                                    <div class="post-item-mid">
+            <div class="post-item-image">
+            <a href="/blog/best-categorical-variable-encoding-techniques/">
+                
+
+        
+        <img src="https://datamites.com/blog/assets/img/img_bg_md.png" data-src="https://datamites.com/blog/uploads/images/2023/11/image_380x226_654484bab1f90.jpg" alt="Best Categorical Variable Encoding Techniques" class="lazyload img-responsive img-post" width="1" height="1"/>
+    
+            </a>
+        </div>
+        <h3 class="title"><a href="/blog/best-categorical-variable-encoding-techniques/">Best Categorical Variable Encoding Techniques</a></h3>
+    <p class="post-meta">
+            <a href="/blog/profile/datamites-team/">Datamites Team</a>
+    <span>Apr 27, 2021</span>
+    <span><i class="icon-comment"></i>0</span>
+    <span class="m-r-0"><i class="icon-eye"></i>831</span>
+    </p>
+</div>                                </div>
+                                                                <div class="col-sm-4 col-xs-12">
+                                    <div class="post-item-mid">
+            <div class="post-item-image">
+            <a href="/blog/the-future-of-data-science-careers-in-dehradun-is-it-still-booming/">
+                
+
+        
+        <img src="https://datamites.com/blog/assets/img/img_bg_md.png" data-src="https://datamites.com/blog/uploads/images/202411/image_600x300_67485e58e7ce2.jpg" alt="The Future of Data Science Careers in Dehradun: Is It Still Booming?" class="lazyload img-responsive img-post" width="1" height="1"/>
+    
+            </a>
+        </div>
+        <h3 class="title"><a href="/blog/the-future-of-data-science-careers-in-dehradun-is-it-still-booming/">The Future of Data Science Careers in Dehradun: Is It Still...</a></h3>
+    <p class="post-meta">
+            <a href="/blog/profile/prerana-b-a/">Prerana B A</a>
+    <span>Aug 19, 2026</span>
+    <span><i class="icon-comment"></i>0</span>
+    <span class="m-r-0"><i class="icon-eye"></i>450</span>
+    </p>
+</div>                                </div>
+                                                                <div class="col-sm-4 col-xs-12">
+                                    <div class="post-item-mid">
+            <div class="post-item-image">
+            <a href="/blog/how-to-become-a-data-scientist-in-mysore/">
+                
+
+        
+        <img src="https://datamites.com/blog/assets/img/img_bg_md.png" data-src="https://datamites.com/blog/uploads/images/2023/11/image_380x226_6544b6b697b1f.jpg" alt="How to become a Data Scientist in Mysore?" class="lazyload img-responsive img-post" width="1" height="1"/>
+    
+            </a>
+        </div>
+        <h3 class="title"><a href="/blog/how-to-become-a-data-scientist-in-mysore/">How to become a Data Scientist in Mysore?</a></h3>
+    <p class="post-meta">
+            <a href="/blog/profile/datamites-team/">Datamites Team</a>
+    <span>Sep 6, 2023</span>
+    <span><i class="icon-comment"></i>0</span>
+    <span class="m-r-0"><i class="icon-eye"></i>441</span>
+    </p>
+</div>                                </div>
+                                                        </div>
+                    </div>
+                </section>
+                                    <section id="comments" class="section">
+                        <div class="col-sm-12 col-xs-12">
+                            <div class="row">
+                                <div class="comment-section">
+                                                                            <ul class="nav nav-tabs">
+                                                                                            <li class="active"><a data-toggle="tab" href="#site_comments">Comments</a></li>
+                                                                                                                                </ul>
+                                        <div class="tab-content">
+                                                                                            <div id="site_comments" class="tab-pane fade in active">
+                                                        <form id="add_comment">
+        <input type="hidden" name="parent_id" value="0">
+        <input type="hidden" name="post_id" value="194">
+        <div class="form-row">
+            <div class="row">
+                <div class="form-group col-md-6">
+                    <label>Name</label>
+                    <input type="text" name="name" class="form-control form-input" maxlength="40" placeholder="Name">
+                </div>
+                <div class="form-group col-md-6">
+                    <label>Email</label>
+                    <input type="email" name="email" class="form-control form-input" maxlength="100" placeholder="Email">
+                </div>
+            </div>
+        </div>
+        <div class="form-group">
+            <label>Comment</label>
+            <textarea name="comment" class="form-control form-input form-textarea" maxlength="4999" placeholder="Leave your comment..."></textarea>
+        </div>
+        <div class="form-group">
+                    </div>
+        <button type="submit" class="btn btn-md btn-custom">Post Comment</button>
+    </form>
+<div id="message-comment-result" class="message-comment-result"></div>
+                                                    <div id="comment-result">
+                                                        <input type="hidden" value="5" id="post_comment_limit">
+<div class="row">
+    <div class="col-sm-12">
+        <div class="comments">
+                        <ul class="comment-list">
+                            </ul>
+        </div>
+    </div>
+    </div>
+                                                    </div>
+                                                </div>
+                                                                                    </div>
+                                                                    </div>
+                            </div>
+                        </div>
+                    </section>
+                            </div>
+                            <div id="sidebar" class="col-sm-3 col-xs-12">                    <!-- 
+
+
+<div class="row">
+    <div class="col-sm-12">
+        <div class="sidebar-widget">
+            <div class="widget-head"><h4 class="title">DROP US A QUERY</h4></div>
+            <div class="widget-body">
+                        	 <form action="https://datamites.com/blog/drop-query/" method="post" id="form_validate" class="validate_terms drop-a-query">
+                    <input type="hidden" name="app_csrf_token" value="aecbf3dec2dae19e79c46811f6638336" />                                        <input type="hidden" name="addr" value="">
+                    <div class="form-group">
+                          <input type="text" class="form-control form-input" name="name" placeholder="Your Name*" maxlength="199" minlength="1" pattern=".*\S+.*" value="" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" class="form-control form-input" name="email" maxlength="199" placeholder="Email Address*" value="" required>
+                    </div>
+                    <div class="form-group">
+                                            <input type="number" class="form-control form-input" name="phone" maxlength="199" placeholder="Phone Number*" value="" required id="dropQuery">
+                                            </div>
+                    <div class="form-group">
+                        <select class="form-control form-input" name="course" value="" required>
+                        	<option value=""> Select Course* </option>
+                        	<option value="Data Science Foundation">Data Science Foundation</option>
+                            <option value="Machine Learning">Machine Learning</option>
+                            <option value="Artificial Intelligence">Artificial Intelligence</option>
+                            <option value="Deep Learning">Deep Learning</option>
+                            <option value="Data Mining">Data Mining</option>
+                            <option value="IOT">IOT</option>
+                            <option value="Python">Python</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <select class="form-control form-input" name="city" value="" required>
+                        	<option value=""> Your City* </option>
+                        	<option value="Bangalore">Bangalore</option>
+                        	<option value="Chennai">Chennai</option>
+                        	<option value="Delhi">Delhi</option>
+                        	<option value="Hyderabad">Hyderabad</option>
+                        	<option value="Mumbai">Mumbai</option>
+                        	<option value="Pune">Pune</option>
+                        </select>
+                    </div>
+                   
+                    <div class="form-group">
+                        <label class="custom-checkbox">
+                            <input type="checkbox" class="checkbox_terms_conditions" required checked="checked">
+                            <span class="checkbox-icon"><i class="icon-check"></i></span>
+                            <strong>I agree to be contacted over email and phone</strong>
+                        </label>
+                    </div>
+                    <div class="form-group">
+                                            </div>
+                    <div class="form-group">
+                        <button type="submit" class="btn btn-md btn-custom pull-left">ENQUIRE NOW</button>
+                    </div>
+                 </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+                <div class="row">
+                    <div class="col-sm-12">
+                        <div class="sidebar-widget">
+                            <div class="widget-head"><h4 class="title">Follow Us</h4></div>
+                            <div class="widget-body">
+                                <ul class="widget-follow">
+                                                                            <li><a class="facebook" href="https://www.facebook.com/DataMites/" target="_blank" rel="noopener noreferrer nofollow"><i class="icon-facebook"></i><span>Facebook</span></a></li>
+                                                                            <li><a class="twitter" href="https://twitter.com/DataMites" target="_blank" rel="noopener noreferrer nofollow"><i class="icon-twitter"></i><span>Twitter</span></a></li>
+                                                                            <li><a class="instagram" href="https://www.instagram.com/datamites/" target="_blank" rel="noopener noreferrer nofollow"><i class="icon-instagram"></i><span>Instagram</span></a></li>
+                                                                            <li><a class="linkedin" href="https://in.linkedin.com/company/datamites" target="_blank" rel="noopener noreferrer nofollow"><i class="icon-linkedin"></i><span>Linkedin</span></a></li>
+                                                                            <li><a class="youtube" href="https://www.youtube.com/channel/UCpbMQO3wyA-vfYiCiIGB8Iw" target="_blank" rel="noopener noreferrer nofollow"><i class="icon-youtube"></i><span>Youtube</span></a></li>
+                                                                    </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                            <div class="row">
+                    <div class="col-sm-12">
+                        <div class="sidebar-widget">
+    <div class="widget-head"><h4 class="title">Random Posts</h4></div>
+    <div class="widget-body">
+        <div class="random-slider-container">
+            <div id="random-slider" class="random-slider">
+                                                    <div class="post-item">
+                                        <a href="/blog/ai-career-success-stories/">
+                                            <span class="category-label category-label-random-slider" style="background-color: #000000">AI Career Success Stories</span>
+                                        </a>
+                                                                                    <div class="post-item-image">
+                                                <a href="/blog/how-to-become-an-ai-engineer-harshithas-career-journey/">
+                                                    
+
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAWgAAADXAQMAAAANwFmCAAAAA1BMVEVHcEyC+tLSAAAAAXRSTlMAQObYZgAAACBJREFUGBntwTEBAAAAwiD7p14KP2AAAAAAAAAAAABwESaiAAGA8Fz0AAAAAElFTkSuQmCC" alt="bg" class="img-responsive img-bg" width="360" height="215"/>
+        <div class="img-container">
+                        <img  src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAWgAAADXAQMAAAANwFmCAAAAA1BMVEVHcEyC+tLSAAAAAXRSTlMAQObYZgAAACBJREFUGBntwTEBAAAAwiD7p14KP2AAAAAAAAAAAABwESaiAAGA8Fz0AAAAAElFTkSuQmCC" data-lazy="https://datamites.com/blog/uploads/images/202612/image_600x300_6b227ea21d29b.webp" alt="How to Become an AI Engineer: Harshitha’s Career Journey" class="img-cover" width="360" height="215" />
+        </div>
+    
+                                                </a>
+                                            </div>
+                                                                                <h3 class="title title-random-slider">
+                                            <a href="/blog/how-to-become-an-ai-engineer-harshithas-career-journey/">
+                                                How to Become an AI Engineer: Harshitha’s Career Journey                                            </a>
+                                        </h3>
+                                        <p class="post-meta">
+                                                <a href="/blog/profile/prathap-kumar/">Prathap Kumar</a>
+    <span>Dec 17, 2026</span>
+    <span><i class="icon-comment"></i>0</span>
+    <span class="m-r-0"><i class="icon-eye"></i>35</span>
+                                        </p>
+                                        <p class="description">
+                                            Discover how Harshitha became an AI engineer through independent learning, practical...                                        </p>
+                                    </div>
+                                                                    <div class="post-item">
+                                        <a href="/blog/press-release/">
+                                            <span class="category-label category-label-random-slider" style="background-color: #000000">Press Release</span>
+                                        </a>
+                                                                                    <div class="post-item-image">
+                                                <a href="/blog/datamites-wins-best-edtech-institute-in-india-award-in-skill-development-at-bw-education-awards/">
+                                                    
+
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAWgAAADXAQMAAAANwFmCAAAAA1BMVEVHcEyC+tLSAAAAAXRSTlMAQObYZgAAACBJREFUGBntwTEBAAAAwiD7p14KP2AAAAAAAAAAAABwESaiAAGA8Fz0AAAAAElFTkSuQmCC" alt="bg" class="img-responsive img-bg" width="360" height="215"/>
+        <div class="img-container">
+                        <img  src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAWgAAADXAQMAAAANwFmCAAAAA1BMVEVHcEyC+tLSAAAAAXRSTlMAQObYZgAAACBJREFUGBntwTEBAAAAwiD7p14KP2AAAAAAAAAAAABwESaiAAGA8Fz0AAAAAElFTkSuQmCC" data-lazy="https://datamites.com/blog/uploads/images/202611/image_600x300_6afeb87be4ac6.webp" alt="DataMites Wins Best EdTech Institute in India 2026 Award in Skill Development at BW Education Awards" class="img-cover" width="360" height="215" />
+        </div>
+    
+                                                </a>
+                                            </div>
+                                                                                <h3 class="title title-random-slider">
+                                            <a href="/blog/datamites-wins-best-edtech-institute-in-india-award-in-skill-development-at-bw-education-awards/">
+                                                DataMites Wins Best EdTech Institute in India 2026 Award...                                            </a>
+                                        </h3>
+                                        <p class="post-meta">
+                                                <a href="/blog/profile/prerana-b-a/">Prerana B A</a>
+    <span>Nov 19, 2026</span>
+    <span><i class="icon-comment"></i>0</span>
+    <span class="m-r-0"><i class="icon-eye"></i>87</span>
+                                        </p>
+                                        <p class="description">
+                                            DataMites wins the Best EdTech Institute in India 2026 Award for Skill Development...                                        </p>
+                                    </div>
+                                                                    <div class="post-item">
+                                        <a href="/blog/ai-marketing-resources/">
+                                            <span class="category-label category-label-random-slider" style="background-color: #000000">AI Marketing Resources</span>
+                                        </a>
+                                                                                    <div class="post-item-image">
+                                                <a href="/blog/how-to-get-into-ai-marketing-a-beginners-career-guide/">
+                                                    
+
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAWgAAADXAQMAAAANwFmCAAAAA1BMVEVHcEyC+tLSAAAAAXRSTlMAQObYZgAAACBJREFUGBntwTEBAAAAwiD7p14KP2AAAAAAAAAAAABwESaiAAGA8Fz0AAAAAElFTkSuQmCC" alt="bg" class="img-responsive img-bg" width="360" height="215"/>
+        <div class="img-container">
+                        <img  src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAWgAAADXAQMAAAANwFmCAAAAA1BMVEVHcEyC+tLSAAAAAXRSTlMAQObYZgAAACBJREFUGBntwTEBAAAAwiD7p14KP2AAAAAAAAAAAABwESaiAAGA8Fz0AAAAAElFTkSuQmCC" data-lazy="https://datamites.com/blog/uploads/images/202609/image_600x300_6aabe3cd098a3.jpg" alt="How to Get Into AI Marketing? A Beginner’s Career Guide" class="img-cover" width="360" height="215" />
+        </div>
+    
+                                                </a>
+                                            </div>
+                                                                                <h3 class="title title-random-slider">
+                                            <a href="/blog/how-to-get-into-ai-marketing-a-beginners-career-guide/">
+                                                How to Get Into AI Marketing? A Beginner’s Career Guide                                            </a>
+                                        </h3>
+                                        <p class="post-meta">
+                                                <a href="/blog/profile/kriti-maurya/">Kriti Maurya</a>
+    <span>Sep 17, 2026</span>
+    <span><i class="icon-comment"></i>0</span>
+    <span class="m-r-0"><i class="icon-eye"></i>143</span>
+                                        </p>
+                                        <p class="description">
+                                            Learn how to get into AI marketing with this beginner-friendly career guide. Explore...                                        </p>
+                                    </div>
+                                                                    <div class="post-item">
+                                        <a href="/blog/power-bi-resources/">
+                                            <span class="category-label category-label-random-slider" style="background-color: #0e0e0e">Power BI Resources</span>
+                                        </a>
+                                                                                    <div class="post-item-image">
+                                                <a href="/blog/power-bi-job-opportunities-bhopal/">
+                                                    
+
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAWgAAADXAQMAAAANwFmCAAAAA1BMVEVHcEyC+tLSAAAAAXRSTlMAQObYZgAAACBJREFUGBntwTEBAAAAwiD7p14KP2AAAAAAAAAAAABwESaiAAGA8Fz0AAAAAElFTkSuQmCC" alt="bg" class="img-responsive img-bg" width="360" height="215"/>
+        <div class="img-container">
+                        <img  src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAWgAAADXAQMAAAANwFmCAAAAA1BMVEVHcEyC+tLSAAAAAXRSTlMAQObYZgAAACBJREFUGBntwTEBAAAAwiD7p14KP2AAAAAAAAAAAABwESaiAAGA8Fz0AAAAAElFTkSuQmCC" data-lazy="https://datamites.com/blog/uploads/images/202502/image_600x300_67a49d83f2bf0.jpg" alt="Exploring Power BI Job Opportunities in Bhopal" class="img-cover" width="360" height="215" />
+        </div>
+    
+                                                </a>
+                                            </div>
+                                                                                <h3 class="title title-random-slider">
+                                            <a href="/blog/power-bi-job-opportunities-bhopal/">
+                                                Exploring Power BI Job Opportunities in Bhopal                                            </a>
+                                        </h3>
+                                        <p class="post-meta">
+                                                <a href="/blog/profile/farheen-sabha/">Farheen Sabha</a>
+    <span>Feb 8, 2025</span>
+    <span><i class="icon-comment"></i>0</span>
+    <span class="m-r-0"><i class="icon-eye"></i>405</span>
+                                        </p>
+                                        <p class="description">
+                                            Discover the growing Power BI job market in Bhopal and explore career opportunities....                                        </p>
+                                    </div>
+                                                                    <div class="post-item">
+                                        <a href="/blog/data-engineer-resources/">
+                                            <span class="category-label category-label-random-slider" style="background-color: #000000">Data Engineer Resources</span>
+                                        </a>
+                                                                                    <div class="post-item-image">
+                                                <a href="/blog/data-engineer-course-fee-in-hyderabad/">
+                                                    
+
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAWgAAADXAQMAAAANwFmCAAAAA1BMVEVHcEyC+tLSAAAAAXRSTlMAQObYZgAAACBJREFUGBntwTEBAAAAwiD7p14KP2AAAAAAAAAAAABwESaiAAGA8Fz0AAAAAElFTkSuQmCC" alt="bg" class="img-responsive img-bg" width="360" height="215"/>
+        <div class="img-container">
+                        <img  src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAWgAAADXAQMAAAANwFmCAAAAA1BMVEVHcEyC+tLSAAAAAXRSTlMAQObYZgAAACBJREFUGBntwTEBAAAAwiD7p14KP2AAAAAAAAAAAABwESaiAAGA8Fz0AAAAAElFTkSuQmCC" data-lazy="https://datamites.com/blog/uploads/images/202405/image_380x226_664d9f7928ec0.jpg" alt="Data Engineer Course Fee in Hyderabad" class="img-cover" width="360" height="215" />
+        </div>
+    
+                                                </a>
+                                            </div>
+                                                                                <h3 class="title title-random-slider">
+                                            <a href="/blog/data-engineer-course-fee-in-hyderabad/">
+                                                Data Engineer Course Fee in Hyderabad                                            </a>
+                                        </h3>
+                                        <p class="post-meta">
+                                                <a href="/blog/profile/farheen-sabha/">Farheen Sabha</a>
+    <span>May 22, 2024</span>
+    <span><i class="icon-comment"></i>0</span>
+    <span class="m-r-0"><i class="icon-eye"></i>1158</span>
+                                        </p>
+                                        <p class="description">
+                                            Explore the various Data Engineer courses available in Hyderabad, designed to equip...                                        </p>
+                                    </div>
+                                            </div>
+            <div id="random-slider-nav" class="slider-nav random-slider-nav">
+                <button class="prev"><i class="icon-arrow-left"></i></button>
+                <button class="next"><i class="icon-arrow-right"></i></button>
+            </div>
+        </div>
+    </div>
+</div>                    </div>
+                </div>
+            
+
+ -->
+                </div>
+                    </div>
+    </div>
+</div>
+<script>
+    function videoiframe(spanClass, viclink, vicheight) {
+		vichegihtpx = '304';
+		if (vicheight == 1) {
+			vichegihtpx = '222';
+		}
+		$("#" + spanClass).html("");
+		$('#' + spanClass).html('<iframe id="iframe" src="' + viclink + '?autoplay=1" class="thumbnail-youtube" width="100%" height="' + vichegihtpx + '"  frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"></iframe>');
+	}
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {const links = document.querySelectorAll(".left_side_bar_main_div a");
+const h2List = [...document.querySelectorAll(".post-content h2:not(.post-summary)")];const h3List = [...document.querySelectorAll(".post-content h3")];
+const offset = () => window.innerWidth >= 992 ? 10 : 80;
+// Build element map for quick lookup
+const elementMap = new Map();links.forEach(link => {const type = link.getAttribute("data-type");const index = parseInt(link.getAttribute("data-index"));
+const parent = link.getAttribute("data-parent");if (type === "h2") {elementMap.set(link, h2List[index]);} else if (type === "h3") {
+const parentH2 = h2List[parseInt(parent)];const nextH2 = h2List[parseInt(parent) + 1];let count = 0;
+for (let h3 of h3List) {if (h3.compareDocumentPosition(parentH2) === Node.DOCUMENT_POSITION_PRECEDING &&(!nextH2 || nextH2.compareDocumentPosition(h3) === Node.DOCUMENT_POSITION_PRECEDING)) {
+if (count === index) {elementMap.set(link, h3);break;}count++;}}}});
+// Toggle icon click handler
+document.querySelectorAll(".toggle-icon").forEach(icon => {icon.addEventListener("click", e => {e.preventDefault();
+e.stopPropagation();const parentLi = icon.closest(".h2-parent");if (parentLi) {parentLi.classList.toggle("expanded");}});});
+// Link click handler - only scroll, no toggle
+links.forEach(link => {link.addEventListener("click", e => {e.preventDefault();const target = elementMap.get(link);
+// Scroll to target
+if (target) {const top = target.getBoundingClientRect().top + window.pageYOffset - offset();window.scrollTo({ top, behavior: "smooth" });}});});
+// Scroll handler
+const updateActive = () => {let active = null;[...h3List, ...h2List].forEach(el => {if (el.getBoundingClientRect().top <= 100) active = el;});
+links.forEach(link => {const isActive = elementMap.get(link) === active;link.classList.toggle("active", isActive);link.classList.toggle("normal", !isActive);
+// Auto-expand parent h2 if h3 is active
+if (isActive && link.getAttribute("data-type") === "h3") {const parentIndex = link.getAttribute("data-parent");
+const parentH2Link = document.querySelector(`a[data-type="h2"][data-index="${parentIndex}"]`);if (parentH2Link) {
+const parentLi = parentH2Link.closest(".h2-parent");if (parentLi) parentLi.classList.add("expanded");}}});};window.addEventListener("scroll", updateActive);updateActive();});
+</script>
+  <style>
+    .left_side_bar_main_div a:hover{
+        color:var(--vr-theme-color)!important;
+    }
+  </style>
+<script type="application/ld+json">[{
+"@context": "http://schema.org",
+"@type": "Organization",
+"url": "https://datamites.com/blog",
+"logo": {"@type": "ImageObject","width": 190,"height": 60,"url": "https://datamites.com/blog/uploads/logo/logo_66017f17ca6426-14172433-72258308.jpg"},"sameAs": ["https://www.facebook.com/DataMites/","https://twitter.com/DataMites","https://www.instagram.com/datamites/","https://in.linkedin.com/company/datamites","https://www.youtube.com/channel/UCpbMQO3wyA-vfYiCiIGB8Iw"]
+},
+{
+    "@context": "http://schema.org",
+    "@type": "WebSite",
+    "url": "https://datamites.com/blog",
+    "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://datamites.com/blog/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+    }
+}]
+</script>
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://datamites.com/blog/data-science-job-interviews/"
+    },
+    "headline": "Data Science Job Interviews",
+    "name": "Data Science Job Interviews",
+    "articleSection": "Data Science Resources",
+    "image": {
+        "@type": "ImageObject",
+        "url": "https://datamites.com/blog/uploads/images/202608/image_600x300_6a9036d5ec007.jpg",
+        "width": 750,
+        "height": 500
+    },
+    "datePublished": "2026-08-27T08:55:00+0530",
+    "dateModified": "2026-08-27T18:59:09+0530",
+    "inLanguage": "en-US",
+    "keywords": "data science course, data science training",
+    "author": {
+        "@type": "Person",
+        "name": "Datamites Team"
+    },
+    "publisher": {
+    "@type": "Organization",
+    "name": "DataMites Blog",
+    "logo": {
+        "@type": "ImageObject",
+        "width": 190,
+        "height": 60,
+        "url": "https://datamites.com/blog/uploads/logo/logo_66017f17ca6426-14172433-72258308.jpg"
+    }
+    },
+    "description": "Prepare for Data Science job interviews with insights into common interview questions, technical skills, problem-solving approaches, and key concepts. Learn how to confidently handle interviews and improve your chances of landing the right role."
+}
+</script>
+
+<a href="#" class="scrollup"><i class="icon-arrow-up"></i></a>
+<script src="https://datamites.com/blog/assets/js/jquery-1.12.4.min.js"></script>
+<script src="https://datamites.com/blog/assets/js/plugins-2.0.js"></script>
+<script>$("form[method='post']").append("<input type='hidden' name='sys_lang_id' value='1'>");</script>
+<script src="https://datamites.com/blog/assets/js/script-2.0.min.js"></script>
+
+<script id="recaptcha-script"></script>
+<script>
+    $('#dropQuery').change(function(e) {
+        $('#recaptcha-script').attr('src', 'https://www.google.com/recaptcha/api.js?render=REDACTED_RECAPTCHA_SITE_KEY');
+        $('#recaptcha-script').on('load', function() {
+            grecaptcha.ready(function() {
+                grecaptcha.execute('REDACTED_RECAPTCHA_SITE_KEY', {
+                    action: 'submit'
+                }).then(function(token) {
+                    $(".drop-a-query").append(
+                        "<input type='hidden' name='g-recaptcha-response' value='" + token + "'>"
+                    );
+                });
+            });
+        });
+    });
+    $('#contactEmail').change(function(e) {
+        $('#recaptcha-script').attr('src', 'https://www.google.com/recaptcha/api.js?render=REDACTED_RECAPTCHA_SITE_KEY');
+        $('#recaptcha-script').on('load', function() {
+            grecaptcha.ready(function() {
+                grecaptcha.execute('REDACTED_RECAPTCHA_SITE_KEY', {
+                    action: 'submit'
+                }).then(function(token) {
+                    $(".contactForm").append(
+                        "<input type='hidden' name='g-recaptcha-response' value='" + token + "'>"
+                    );
+                });
+            });
+        });
+    });
+    
+</script>

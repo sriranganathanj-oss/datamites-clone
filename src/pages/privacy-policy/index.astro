@@ -1,0 +1,11 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import pageHtml from '../../data/raw/page__privacy-policy.html?raw';
+---
+<Layout
+  title={"PRIVACY POLICY"}
+  description={"PRIVACY POLICY"}
+  keywords={"PRIVACY POLICY"}
+>
+  <Fragment set:html={pageHtml} />
+</Layout>

@@ -1,0 +1,11 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import pageHtml from '../../data/raw/page__reviews.html?raw';
+---
+<Layout
+  title={"Student Reviews – What Learners Say About DataMites"}
+  description={"Read real reviews and testimonials from DataMites learners. Discover how our training helped them achieve success in Data Science & AI."}
+  keywords={"datamites reviews, student feedback, course testimonials, training experiences"}
+>
+  <Fragment set:html={pageHtml} />
+</Layout>

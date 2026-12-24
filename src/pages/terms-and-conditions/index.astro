@@ -1,0 +1,11 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import pageHtml from '../../data/raw/page__terms-and-conditions.html?raw';
+---
+<Layout
+  title={"General Terms and Conditions - Datamites"}
+  description={"All services performed by or under the auspices of Datamites are subject to these General Terms & Conditions that support and complement the specific Terms & Conditions related to that service/engagement: 1: General Unless specifically agreed in writing by Datamites, all contracts are subject to the following Terms and Conditions. Any general Terms and Conditions"}
+  keywords={"Datamites"}
+>
+  <Fragment set:html={pageHtml} />
+</Layout>

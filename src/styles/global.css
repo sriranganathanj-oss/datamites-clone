@@ -1,0 +1,21 @@
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+/* Keep main header clickable above sticky sub-navigation */
+header,
+.top-header,
+.navbar {
+  position: relative;
+  z-index: 1000;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Ensure images never overflow containers */
+img {
+  max-width: 100%;
+}

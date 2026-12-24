@@ -1,0 +1,65 @@
+---
+import '../styles/global.css';
+import headStylesHtml from '../data/raw/head-styles.html?raw';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+
+interface Props {
+  title?: string;
+  description?: string;
+  keywords?: string;
+}
+
+const {
+  title = 'Datamites Global Training Institute - Data Science & AI Courses',
+  description = 'DataMites is a leading global training institute offering accredited certification courses in Data Science, Artificial Intelligence, Machine Learning, Python, Data Analytics, and Data Engineering.',
+  keywords = 'DataMites, data science course, artificial intelligence training, machine learning, python training',
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {keywords && <meta name="keywords" content={keywords} />}
+    <link rel="icon" type="image/png" href="https://datamites.com/resource/images/favicon.ico" />
+
+    <!-- Core exact stylesheet -->
+    <link rel="stylesheet" href="/resource/css/styles-all.css" />
+
+    <!-- Extracted inline styles -->
+    <Fragment set:html={headStylesHtml} />
+
+    <!-- Core scripts -->
+    <script is:inline src="/resource/js/jquery.min.js"></script>
+  </head>
+  <body>
+    <Header />
+    <main>
+      <slot />
+    </main>
+    <Footer />
+    <script is:inline src="/resource/js/javascript-all.js"></script>
+    <script is:inline src="/resource/js/main.js"></script>
+    <script is:inline>
+      // Immediately populate any lazy-loaded images with data-src
+      function hydrateLazyImages() {
+        document.querySelectorAll('img[data-src]').forEach(function (img) {
+          var ds = img.getAttribute('data-src');
+          if (ds && (!img.getAttribute('src') || img.getAttribute('src').startsWith('data:'))) {
+            img.setAttribute('src', ds);
+          }
+        });
+      }
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', hydrateLazyImages);
+      } else {
+        hydrateLazyImages();
+      }
+    </script>
+  </body>
+</html>

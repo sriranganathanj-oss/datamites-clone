@@ -1,0 +1,11 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import pageHtml from '../../../data/raw/page__blog__data-science-job-interviews.html?raw';
+---
+<Layout
+  title={"Data Science Job Interviews - DataMites Offical Blog"}
+  description={"Prepare for Data Science job interviews with insights into common interview questions, technical skills, problem-solving approaches, and key concepts. Learn how to confidently handle interviews and improve your chances of landing the right role."}
+  keywords={"data science course, data science training"}
+>
+  <Fragment set:html={pageHtml} />
+</Layout>

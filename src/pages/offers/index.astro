@@ -1,0 +1,11 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import pageHtml from '../../data/raw/page__offers.html?raw';
+---
+<Layout
+  title={"Best Course Offers – Data Science, AI, Python & More | DataMites"}
+  description={"Explore the latest offers and discounts on Data Science, AI, and Python courses. Limited-time deals with internships and placement support at DataMites."}
+  keywords={"data science course offers, datamites discounts, AI course deals, limited time offers, course fees discount"}
+>
+  <Fragment set:html={pageHtml} />
+</Layout>

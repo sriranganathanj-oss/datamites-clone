@@ -1,0 +1,11 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import pageHtml from '../../data/raw/page__blog.html?raw';
+---
+<Layout
+  title={"Resources for Data Science - DataMites Offical Blog"}
+  description={"DataMites is providing global data science, machine learning and artificial intelligence courses. Datamites is delivering courses with live project work with internship. All courses are aligned with industry requirements. Both Classroom and Online mode."}
+  keywords={"DataMites Training Institute, Best Training Institute, Top Courses, Data Science, Artificial intelligence, Machine Learning, Deep learning, Data Scientist, Python, R, Statistics, Classroom Training, ONLINE Training, IOT, Tableau"}
+>
+  <Fragment set:html={pageHtml} />
+</Layout>

@@ -1,0 +1,11 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import pageHtml from '../../data/raw/page__bank-details.html?raw';
+---
+<Layout
+  title={"DataMites Bank Details for Course Payments"}
+  description={"View official bank account details of DataMites for course payments, transfers, and transactions."}
+  keywords={"datamites bank details, payment info, account information"}
+>
+  <Fragment set:html={pageHtml} />
+</Layout>

@@ -1,0 +1,11 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import pageHtml from '../../../data/raw/page__data-science-training__university-programs.html?raw';
+---
+<Layout
+  title={"Data Science University Programs – In-Campus Training by DataMites"}
+  description={"Partnered university programs from DataMites for Data Science, AI & ML. In-campus expert-led training with hands-on experience."}
+  keywords={"university data science training, campus programs, AI education, ML courses for students"}
+>
+  <Fragment set:html={pageHtml} />
+</Layout>
