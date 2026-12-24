@@ -1,0 +1,98 @@
+---
+import Layout from '../layouts/Layout.astro';
+import dynamicRoutes from '../data/dynamic-routes.json';
+
+import dsHtml from '../data/raw/page__data-science-training.html?raw';
+import aiHtml from '../data/raw/page__artificial-intelligence-training.html?raw';
+import mlHtml from '../data/raw/page__machine-learning-training.html?raw';
+import daHtml from '../data/raw/page__data-analytics-certification-course-training.html?raw';
+import deHtml from '../data/raw/page__data-engineer-certification-course-training.html?raw';
+import pyHtml from '../data/raw/page__python-training.html?raw';
+import tblHtml from '../data/raw/page__tableau-training.html?raw';
+import iotHtml from '../data/raw/page__iot-training.html?raw';
+import mlopsHtml from '../data/raw/page__mlops-certification-course-training.html?raw';
+import pbiHtml from '../data/raw/page__power-bi-certification-course-training.html?raw';
+import dlHtml from '../data/raw/page__deep-learning-training.html?raw';
+import rHtml from '../data/raw/page__r-programming-training.html?raw';
+import webinarsHtml from '../data/raw/page__webinars.html?raw';
+import blogHtml from '../data/raw/page__blog.html?raw';
+import allCoursesHtml from '../data/raw/page__all-courses.html?raw';
+import aiInternshipsHtml from '../data/raw/page__ai-internships.html?raw';
+import dsInternshipsHtml from '../data/raw/page__data-science-internships.html?raw';
+
+export function getStaticPaths() {
+  return dynamicRoutes.map((entry) => ({
+    params: { slug: entry.slug },
+    props: {
+      parent: entry.parent,
+      kind: entry.kind,
+      label: entry.label,
+      courseTitle: entry.courseTitle,
+    },
+  }));
+}
+
+interface Props {
+  parent: string;
+  kind: string;
+  label: string;
+  courseTitle: string;
+}
+
+const { parent, kind, label, courseTitle } = Astro.props;
+
+const htmlMap: Record<string, string> = {
+  'data-science-training': dsHtml,
+  'artificial-intelligence-training': aiHtml,
+  'machine-learning-training': mlHtml,
+  'data-analytics-certification-course-training': daHtml,
+  'data-engineer-certification-course-training': deHtml,
+  'python-training': pyHtml,
+  'tableau-training': tblHtml,
+  'iot-training': iotHtml,
+  'mlops-certification-course-training': mlopsHtml,
+  'power-bi-certification-course-training': pbiHtml,
+  'deep-learning-training': dlHtml,
+  'r-programming-training': rHtml,
+  'webinars': webinarsHtml,
+  'blog': blogHtml,
+  'all-courses': allCoursesHtml,
+  'ai-internships': aiInternshipsHtml,
+  'data-science-internships': dsInternshipsHtml,
+};
+
+const bodyHtml = htmlMap[parent] || allCoursesHtml;
+
+const pageTitle =
+  kind === 'location'
+    ? `${courseTitle} in ${label} | DataMites`
+    : kind === 'webinar'
+      ? `${label} | DataMites Webinars`
+      : kind === 'blog'
+        ? `${label} | DataMites Blog`
+        : `${label} | DataMites`;
+
+const pageDesc =
+  kind === 'location'
+    ? `Explore ${courseTitle} in ${label} with DataMites. Global accredited certification, live online & classroom training, hands-on projects, and placement assistance.`
+    : `${label} - DataMites Global Training Institute.`;
+
+const bannerHeading =
+  kind === 'location' ? `${courseTitle} in ${label}` : label;
+---
+
+<Layout title={pageTitle} description={pageDesc}>
+  <div style="background: linear-gradient(90deg, #0b2c4d 0%, #16518c 100%); color: #fff; padding: 14px 0; border-bottom: 3px solid #ff8500;">
+    <div class="container" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px;">
+      <div style="font-size:18px; font-weight:700;">{bannerHeading}</div>
+      <div style="font-size:13px;">
+        <a href="/" style="color:#ffd180; text-decoration:none;">Home</a>
+        <span style="margin:0 6px; opacity:0.7;">/</span>
+        <a href={`/${parent}/`} style="color:#ffd180; text-decoration:none;">{courseTitle}</a>
+        <span style="margin:0 6px; opacity:0.7;">/</span>
+        <span>{label}</span>
+      </div>
+    </div>
+  </div>
+  <Fragment set:html={bodyHtml} />
+</Layout>
