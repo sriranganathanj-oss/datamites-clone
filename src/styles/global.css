@@ -2,12 +2,117 @@
 @import "tailwindcss/theme.css" layer(theme);
 @import "tailwindcss/utilities.css" layer(utilities);
 
-/* Keep main header clickable above sticky sub-navigation */
-header,
-.top-header,
-.navbar {
+/* Keep top bar and main header crisp and above page content */
+#top-bar {
+  position: relative;
+  z-index: 1001;
+}
+
+#top-bar ul.topbar-012 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 18px;
+  margin: 0;
+  padding: 6px 0;
+  list-style: none;
+}
+
+#top-bar ul.topbar-012 li {
+  float: none !important;
+  display: inline-flex;
+  align-items: center;
+}
+
+#top-bar ul.topbar-012 li a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+header#navbar {
   position: relative;
   z-index: 1000;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+  width: 100%;
+}
+
+header#navbar .navbar {
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding: 8px 0 !important;
+  min-height: 66px;
+}
+
+header#navbar .logo-navi-gation {
+  float: none !important;
+  width: auto !important;
+  flex-shrink: 0;
+}
+
+header#navbar .nav-brand {
+  display: inline-flex;
+  align-items: center;
+  line-height: 1 !important;
+  padding: 0 !important;
+}
+
+@media screen and (min-width: 992px) {
+  header#navbar .navbar-collapse {
+    display: flex !important;
+    justify-content: flex-end !important;
+    align-items: center !important;
+    flex-grow: 1;
+    margin-top: 0 !important;
+    float: none !important;
+  }
+
+  header#navbar #menu {
+    float: none !important;
+    margin-top: 0 !important;
+  }
+
+  header#navbar #menu .main-menu {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 6px;
+    float: none !important;
+    margin: 0 !important;
+    width: auto !important;
+    list-style: none !important;
+  }
+
+  header#navbar #menu .main-menu > li {
+    float: none !important;
+    width: auto !important;
+    border: none !important;
+  }
+
+  header#navbar #menu .main-menu > li > a {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 4px;
+    padding: 14px 12px !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    color: #222 !important;
+    text-decoration: none !important;
+    white-space: nowrap !important;
+  }
+
+  header#navbar #menu .main-menu > li > a:hover {
+    color: #ea580c !important;
+  }
 }
 
 /* Smooth scrolling */
